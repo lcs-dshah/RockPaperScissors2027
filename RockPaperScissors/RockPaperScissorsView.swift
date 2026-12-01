@@ -335,7 +335,7 @@ struct RockPaperScissorsView: View {
                         
                         if computerScore == targetScore {
                             result = "Oh no, the computer beat you this round!"
-                            messageColor = Color.purple
+                            messageColor = Color.pink
                         }
         }
         
